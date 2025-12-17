@@ -1,0 +1,26 @@
+.profile {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid black;
+  cursor: pointer;
+  background: #111;
+  color: white;
+}
+
+.fullname {
+  color: red;
+}
+
+.username {
+  color: gray;
+}
+
+.avatar {
+  width: 120px;
+  border-radius: 50%;
+}
+
+.description {
+  margin-top: 8px;
+}
